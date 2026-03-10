@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.5, user-scalable=yes">
+    <title>IT Academy Quiz Portal | Kengaytirilgan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <!-- Bosh sahifa -->
+        <div id="home-window">
+            <div class="welcome-card">
+                <h1>🚀 IT Academy Super Quiz</h1>
+                <p>9 xil yo'nalish, 180 ta savol. O'z bilimingizni sinab ko'ring!</p>
+            </div>
+            <div class="category-grid" id="category-list"></div>
+        </div>
+
+        <!-- Test oynasi -->
+        <div id="quiz-window">
+            <div class="quiz-header">
+                <span class="category-badge" id="cat-label">Kategoriya</span>
+                <div class="progress-container">
+                    <div class="progress-text">
+                        <span id="counter-label">1/30</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="p-fill"></div>
+                    </div>
+                </div>
+            </div>
+            <h2 id="q-text">Savol matni shu yerda</h2>
+            <div class="options" id="opt-container"></div>
+            <div class="controls">
+                <button class="btn-prev" onclick="moveBack()" id="prev-btn">◀ Orqaga</button>
+                <button class="btn-next" onclick="moveNext()" id="next-btn" disabled>Keyingisi ▶</button>
+                <button class="btn-home" onclick="goToHome()">🏠 Bosh sahifa</button>
+            </div>
+        </div>
+
+        <!-- Natija oynasi -->
+        <div id="result-window">
+            <h1>🎉 Tabriklaymiz!</h1>
+            <p>Siz testni muvaffaqiyatli yakunladingiz</p>
+            <div class="score-big" id="final-score">0/30</div>
+            <button class="restart-btn btn-next" onclick="location.reload()">🏠 Bosh sahifaga</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
